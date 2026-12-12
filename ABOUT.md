@@ -2,17 +2,15 @@
 
 **Description**
 
-MUI Growth Lab | Independent five-year revenue strategy for Malayan United Industries with an interactive scenario model, cash-flow analysis, pilot gates and investment memo.
+MUI Growth OS | Agentic AI 5-year revenue strategy & valuation MVP for Malayan United Industries (KLSE: 3891) with 5-agent IC swarm, audited FY25–26 Bursa analysis, Monte Carlo risk engine & 32-case AI benchmarks.
 
 **Topics**
 
-`business-strategy` `financial-modeling` `malaysia` `scenario-analysis` `investment-analysis`
-
-A repository administrator can paste these values into the gear beside **About** on the repository home page. Alternatively, run the following with a GitHub CLI login that can edit repository metadata.
+`agentic-ai` `multi-agent-systems` `business-strategy` `financial-modeling` `monte-carlo` `malaysia` `investment-analysis` `ai-benchmarks`
 
 ```sh
 gh repo edit LeowBrandon/Investment-Holding-Conglomerate---Business-Growth-Strategy-Doubling-Revenue-in-5-Years \
-  --description 'MUI Growth Lab | Independent five-year revenue strategy for Malayan United Industries with an interactive scenario model, cash-flow analysis, pilot gates and investment memo.' \
-  --add-topic business-strategy --add-topic financial-modeling --add-topic malaysia \
-  --add-topic scenario-analysis --add-topic investment-analysis
+  --description 'MUI Growth OS | Agentic AI 5-year revenue strategy & valuation MVP for Malayan United Industries (KLSE: 3891) with 5-agent IC swarm, audited FY25–26 Bursa analysis, Monte Carlo risk engine & 32-case AI benchmarks.' \
+  --add-topic agentic-ai --add-topic multi-agent-systems --add-topic business-strategy --add-topic financial-modeling \
+  --add-topic monte-carlo --add-topic malaysia --add-topic investment-analysis --add-topic ai-benchmarks
 ```

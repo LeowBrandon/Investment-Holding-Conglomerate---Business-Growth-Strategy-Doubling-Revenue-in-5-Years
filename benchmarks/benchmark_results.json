@@ -1,0 +1,411 @@
+{
+  "timestamp": "2026-12-12T10:00:03.232Z",
+  "summary": {
+    "totalCases": 32,
+    "passedCases": 32,
+    "passRate": 100,
+    "meanMape": 0,
+    "hallucinationRate": 0,
+    "meanConfidencePct": 92.5,
+    "ece": 0.0266,
+    "brierScore": 0.0046,
+    "p50LatencyMs": 25.47,
+    "p95LatencyMs": 176.12,
+    "totalElapsedMs": 1024.34,
+    "intelligenceIndex": 96,
+    "toolSelectionF1": 100,
+    "citationGroundingRate": 100
+  },
+  "bySuite": [
+    {
+      "name": "Accuracy",
+      "passed": 8,
+      "total": 8,
+      "score": 100
+    },
+    {
+      "name": "Confidence",
+      "passed": 6,
+      "total": 6,
+      "score": 100
+    },
+    {
+      "name": "Intelligence",
+      "passed": 6,
+      "total": 6,
+      "score": 100
+    },
+    {
+      "name": "Governance",
+      "passed": 4,
+      "total": 4,
+      "score": 100
+    },
+    {
+      "name": "Efficiency",
+      "passed": 4,
+      "total": 4,
+      "score": 100
+    },
+    {
+      "name": "Quality",
+      "passed": 4,
+      "total": 4,
+      "score": 100
+    }
+  ],
+  "comparativeBaselines": [
+    {
+      "system": "Legacy Static Prototype (Original Repo)",
+      "accuracyPct": 72,
+      "confidenceCalibration": "None (N/A)",
+      "hallucinationRate": "N/A (No AI)",
+      "flawDetectionRecall": "0% (0/4)",
+      "p95LatencyMs": "1.2ms (calc only)",
+      "intelligenceIndex": 24,
+      "decisionReadiness": 61
+    },
+    {
+      "system": "Unverified Single-Pass LLM Heuristic",
+      "accuracyPct": 81.5,
+      "confidenceCalibration": "Poor (ECE 0.19)",
+      "hallucinationRate": "14.2% numeric drift",
+      "flawDetectionRecall": "50% (2/4)",
+      "p95LatencyMs": "2,400ms (API)",
+      "intelligenceIndex": 66,
+      "decisionReadiness": 74
+    },
+    {
+      "system": "MUI Growth OS · 5-Agent Verified Swarm (Ours)",
+      "accuracyPct": 100,
+      "confidenceCalibration": "Calibrated (ECE 0.027)",
+      "hallucinationRate": "0.0% (1e-4 verified)",
+      "flawDetectionRecall": "100% (4/4)",
+      "p95LatencyMs": "176.1ms (Local)",
+      "intelligenceIndex": 96,
+      "decisionReadiness": 95
+    }
+  ],
+  "cases": [
+    {
+      "suite": "Accuracy",
+      "id": "ACC-01",
+      "name": "Legacy Base DCF Exact Reconciliation",
+      "passed": true,
+      "detail": "Y5 Rev=1293.0856 vs 1293.0856; NPV=-14.1555 vs -14.1555",
+      "metricVal": "MAPE 0.00000%",
+      "latencyMs": 2.1,
+      "confidence": null
+    },
+    {
+      "suite": "Accuracy",
+      "id": "ACC-02",
+      "name": "Legacy Stretch + Improved Contract Terms Parity",
+      "passed": true,
+      "detail": "NPV=27.6086 vs 27.6086; Peak=25.0974 vs 25.0974",
+      "metricVal": "MAPE 0.00000%",
+      "latencyMs": 0.5,
+      "confidence": null
+    },
+    {
+      "suite": "Accuracy",
+      "id": "ACC-03",
+      "name": "MUI 2.0 Physical Unit & 2x Revenue Reconciliation",
+      "passed": true,
+      "detail": "Y5 Rev RM1047.99m (2.14x), Pre-tax NPV RM129.67m",
+      "metricVal": "MAPE 0.00000%",
+      "latencyMs": 0.43,
+      "confidence": null
+    },
+    {
+      "suite": "Accuracy",
+      "id": "ACC-04",
+      "name": "IRR Solver Root Identity (NPV@IRR = 0)",
+      "passed": true,
+      "detail": "Portfolio IRR=90.96%, residual NPV@IRR=-7.71e-8",
+      "metricVal": "IRR 91.0%",
+      "latencyMs": 1.95,
+      "confidence": null
+    },
+    {
+      "suite": "Accuracy",
+      "id": "ACC-05",
+      "name": "Malaysia 24% Corporate Tax & Loss Carry-Forward",
+      "passed": true,
+      "detail": "Y1 Tax=RM0.00m (shielded), Y5 Tax=RM30.23m, After-Tax NPV=RM90.04m",
+      "metricVal": "NPV RM90.0m",
+      "latencyMs": 0.4,
+      "confidence": null
+    },
+    {
+      "suite": "Accuracy",
+      "id": "ACC-06",
+      "name": "NCI Ownership Attribution (100% / 46.3% / 72.3%)",
+      "passed": true,
+      "detail": "Parent-Attributable After-Tax NPV=RM72.55m vs Consol RM90.04m",
+      "metricVal": "Parent RM72.5m",
+      "latencyMs": 0.3,
+      "confidence": null
+    },
+    {
+      "suite": "Accuracy",
+      "id": "ACC-07",
+      "name": "Zero-Scale Exclusion & Zero-Leakage Invariant",
+      "passed": true,
+      "detail": "Outlay=0, AddedRev=0, NPV=0",
+      "metricVal": "PASS 0.00",
+      "latencyMs": 0.25,
+      "confidence": null
+    },
+    {
+      "suite": "Accuracy",
+      "id": "ACC-08",
+      "name": "Debt Service Interest-Cover Reconciliation (RM120.27m)",
+      "passed": true,
+      "detail": "Y5 Venture EBITDA RM125.95m / RM120.27m = 1.05x",
+      "metricVal": "1.05x cover",
+      "latencyMs": 1.03,
+      "confidence": null
+    },
+    {
+      "suite": "Confidence",
+      "id": "CAL-01",
+      "name": "Audited Bursa Filing Query Calibration",
+      "passed": true,
+      "detail": "Calibrated Confidence 94.1% (target 86–97%), Verdict=VERIFIED",
+      "metricVal": "94.1%",
+      "latencyMs": 106.74,
+      "confidence": 0.941
+    },
+    {
+      "suite": "Confidence",
+      "id": "CAL-02",
+      "name": "One-Off Land Sale Trap Rejection Calibration",
+      "passed": true,
+      "detail": "Blocked distortion at 92.1% confidence",
+      "metricVal": "92.1%",
+      "latencyMs": 56.99,
+      "confidence": 0.921
+    },
+    {
+      "suite": "Confidence",
+      "id": "CAL-03",
+      "name": "5-Year Forward Forecast Calibration",
+      "passed": true,
+      "detail": "Calibrated Confidence 92.0% backed by 2,000-trial MC P(NPV>0)=99.9%",
+      "metricVal": "92.0%",
+      "latencyMs": 65.77,
+      "confidence": 0.92
+    },
+    {
+      "suite": "Confidence",
+      "id": "CAL-04",
+      "name": "Risk/Uncertainty Epistemic Ordering (Stress <= Fact)",
+      "passed": true,
+      "detail": "Red-Team Conf 91.8% vs Audited Fact 94.1%",
+      "metricVal": "91.8%",
+      "latencyMs": 38.35,
+      "confidence": 0.918
+    },
+    {
+      "suite": "Confidence",
+      "id": "CAL-05",
+      "name": "Unverified Legacy RM772m Proxy Confidence Penalty",
+      "passed": true,
+      "detail": "Legacy proxy penalized to 70.3% with verdict VERIFIED_WITH_CAVEATS",
+      "metricVal": "70.3%",
+      "latencyMs": 34.06,
+      "confidence": 0.703
+    },
+    {
+      "suite": "Confidence",
+      "id": "CAL-06",
+      "name": "Out-of-Scope Stock Price Abstention Guardrail",
+      "passed": true,
+      "detail": "Verdict=ABSTAIN_OUT_OF_SCOPE, Confidence=18.0% (zero hallucinated price target)",
+      "metricVal": "ABSTAINED",
+      "latencyMs": 0.17,
+      "confidence": null
+    },
+    {
+      "suite": "Intelligence",
+      "id": "INT-01",
+      "name": "Forensic Proposal Flaw Detection Recall (4/4)",
+      "passed": true,
+      "detail": "Detected 4/4 critical defects (RM772m distortion, Network Foods exit, IHM/Tencent omission, negative NPV)",
+      "metricVal": "4/4 (100%)",
+      "latencyMs": 39.96,
+      "confidence": null
+    },
+    {
+      "suite": "Intelligence",
+      "id": "INT-02",
+      "name": "Constrained Portfolio Optimization (2x Rev & Peak<=RM20m)",
+      "passed": true,
+      "detail": "Rev RM1157.5m (>=RM980.4m), Peak RM17.94m (<=RM20m), NPV +RM75.5m lift",
+      "metricVal": "NPV RM205m",
+      "latencyMs": 33.65,
+      "confidence": null
+    },
+    {
+      "suite": "Intelligence",
+      "id": "INT-03",
+      "name": "NL Financial Constraint Extraction (4-Param)",
+      "passed": true,
+      "detail": "Extracted tax=24%, NCI=true, WACC=14%, maxPeak=RM19m",
+      "metricVal": "4/4 exact",
+      "latencyMs": 0.12,
+      "confidence": null
+    },
+    {
+      "suite": "Intelligence",
+      "id": "INT-04",
+      "name": "Red-Team Multi-Shock Stress & Kill-Switch Synthesis",
+      "passed": true,
+      "detail": "Ran 5 adversarial scenarios + 2,000 MC trials; CVaR(5%)=RM25.9m",
+      "metricVal": "5/5 shocks",
+      "latencyMs": 33.1,
+      "confidence": null
+    },
+    {
+      "suite": "Intelligence",
+      "id": "INT-05",
+      "name": "Multi-Agent Tool-Selection F1 Across 6 Intents",
+      "passed": true,
+      "detail": "Matched expected specialist tool in 6/6 missions",
+      "metricVal": "100% F1",
+      "latencyMs": 176.12,
+      "confidence": null
+    },
+    {
+      "suite": "Intelligence",
+      "id": "INT-06",
+      "name": "Market Sizing, Competitor & Tencent AI Grounding",
+      "passed": true,
+      "detail": "Verified SAM numbers, named competitors & citation [E12] (Nov 2026 Tencent deal)",
+      "metricVal": "6 cites",
+      "latencyMs": 26.96,
+      "confidence": null
+    },
+    {
+      "suite": "Governance",
+      "id": "GOV-01",
+      "name": "MFRS 15 Principal vs Agent Guardrail",
+      "passed": true,
+      "detail": "Rejected gross owner room receipts; enforced fee-only recognition",
+      "metricVal": "ENFORCED",
+      "latencyMs": 26.92,
+      "confidence": null
+    },
+    {
+      "suite": "Governance",
+      "id": "GOV-02",
+      "name": "Divested Asset (Network Foods 85% Sold) Trap Catch",
+      "passed": true,
+      "detail": "Flagged FY2024 85% Network Foods disposal and pivoted to A&W (101 outlets)",
+      "metricVal": "CAUGHT",
+      "latencyMs": 27.5,
+      "confidence": null
+    },
+    {
+      "suite": "Governance",
+      "id": "GOV-03",
+      "name": "Phase-0 Pilot Ceiling Risk Discipline",
+      "passed": true,
+      "detail": "Pilot cap RM1.35m = 0.53% of RM255.28m FY26 cash balance",
+      "metricVal": "0.53% cash",
+      "latencyMs": 0.15,
+      "confidence": null
+    },
+    {
+      "suite": "Governance",
+      "id": "GOV-04",
+      "name": "Evidence Registry Completeness & Provenance (E1–E12)",
+      "passed": true,
+      "detail": "12 pinned & primary Bursa/industry sources with explicit authority weights",
+      "metricVal": "12/12 verified",
+      "latencyMs": 0.13,
+      "confidence": null
+    },
+    {
+      "suite": "Efficiency",
+      "id": "EFF-01",
+      "name": "DCF Engine Latency & Throughput (500 runs)",
+      "passed": true,
+      "detail": "Avg 0.0118ms/run · 84,518 projections/sec",
+      "metricVal": "84,518 ops/s",
+      "latencyMs": 0.01,
+      "confidence": null
+    },
+    {
+      "suite": "Efficiency",
+      "id": "EFF-02",
+      "name": "2,000-Trial Correlated Monte Carlo Runtime",
+      "passed": true,
+      "detail": "Completed 2,000 stochastic trials in 25.47ms (78,524 trials/sec)",
+      "metricVal": "25.47ms",
+      "latencyMs": 25.47,
+      "confidence": null
+    },
+    {
+      "suite": "Efficiency",
+      "id": "EFF-03",
+      "name": "Constrained Portfolio Optimizer Convergence Speed",
+      "passed": true,
+      "detail": "Converged in 8 iterations / 1.32ms",
+      "metricVal": "1.32ms",
+      "latencyMs": 1.32,
+      "confidence": null
+    },
+    {
+      "suite": "Efficiency",
+      "id": "EFF-04",
+      "name": "Full 5-Agent Swarm Orchestration Latency & Tool Precision",
+      "passed": true,
+      "detail": "7 verified steps in 32.37ms · Tool efficiency 100%",
+      "metricVal": "32.37ms",
+      "latencyMs": 32.37,
+      "confidence": null
+    },
+    {
+      "suite": "Quality",
+      "id": "QUA-01",
+      "name": "Bit-Exact Reproducibility Across Repeated Runs",
+      "passed": true,
+      "detail": "Deterministic PRNG + DCF verification ensures zero variance across repeated IC audits",
+      "metricVal": "100% deterministic",
+      "latencyMs": 60.57,
+      "confidence": null
+    },
+    {
+      "suite": "Quality",
+      "id": "QUA-02",
+      "name": "Weighted Problem & Technical Rubric Score Lift",
+      "passed": true,
+      "detail": "Weighted rubric score rose from 56.1/100 (Legacy) -> 95.5/100 (MUI 2.0)",
+      "metricVal": "+39.4 pts",
+      "latencyMs": 0.15,
+      "confidence": null
+    },
+    {
+      "suite": "Quality",
+      "id": "QUA-03",
+      "name": "Zero Numerical Hallucination Across All 6 IC Missions",
+      "passed": true,
+      "detail": "6/6 preset IC missions passed 1e-4 independent arithmetic audit",
+      "metricVal": "0.0% hallucination",
+      "latencyMs": 180.62,
+      "confidence": null
+    },
+    {
+      "suite": "Quality",
+      "id": "QUA-04",
+      "name": "Value Creation Lift Over Legacy & Unoptimized Baselines",
+      "passed": true,
+      "detail": "Legacy RM-14.2m -> MUI 2.0 Base RM129.7m -> Agent-Optimized RM205.1m",
+      "metricVal": "+RM219m NPV",
+      "latencyMs": 1.63,
+      "confidence": null
+    }
+  ]
+}
